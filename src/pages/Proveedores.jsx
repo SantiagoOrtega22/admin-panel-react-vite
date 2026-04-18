@@ -1,12 +1,12 @@
 import { useState } from 'react'
 
 const proveedoresData = [
-  { id: 1, empresa: 'Distribuciones Norte S.L.', contacto: 'Roberto Gómez', email: 'rgomez@distnorte.com', telefono: '+34 911 234 567', categoria: 'Electrónica', estado: 'Activo', calificacion: 5 },
-  { id: 2, empresa: 'Suministros del Sur', contacto: 'Elena Vargas', email: 'evargas@sumsur.com', telefono: '+34 954 345 678', categoria: 'Oficina', estado: 'Activo', calificacion: 4 },
-  { id: 3, empresa: 'Materiales Ibéricos', contacto: 'Fernando Castro', email: 'fcastro@mativericos.com', telefono: '+34 932 456 789', categoria: 'Construcción', estado: 'Inactivo', calificacion: 3 },
-  { id: 4, empresa: 'Tech Solutions S.A.', contacto: 'Sofía Herrera', email: 'sherrera@techsol.com', telefono: '+34 912 567 890', categoria: 'Electrónica', estado: 'Activo', calificacion: 5 },
-  { id: 5, empresa: 'Alimentos Premium', contacto: 'Antonio Ramos', email: 'aramos@aliprem.com', telefono: '+34 963 678 901', categoria: 'Alimentación', estado: 'Activo', calificacion: 4 },
-  { id: 6, empresa: 'Moda y Estilo', contacto: 'Lucía Mendoza', email: 'lmendoza@modaestilo.com', telefono: '+34 944 789 012', categoria: 'Textil', estado: 'Pendiente', calificacion: 0 },
+  { id: 1, empresa: 'Distribuciones Norte S.L.', contacto: 'Roberto Gómez', email: 'rgomez@distnorte.com', telefono: '+57 3112234567', categoria: 'Electrónica', estado: 'Activo', calificacion: 5 },
+  { id: 2, empresa: 'Suministros del Sur', contacto: 'Elena Vargas', email: 'evargas@sumsur.com', telefono: '+57 3209345678', categoria: 'Oficina', estado: 'Activo', calificacion: 4 },
+  { id: 3, empresa: 'Materiales Ibéricos', contacto: 'Fernando Castro', email: 'fcastro@mativericos.com', telefono: '+57 3152456789', categoria: 'Construcción', estado: 'Inactivo', calificacion: 3 },
+  { id: 4, empresa: 'Tech Solutions S.A.', contacto: 'Sofía Herrera', email: 'sherrera@techsol.com', telefono: '+57 3165567890', categoria: 'Electrónica', estado: 'Activo', calificacion: 5 },
+  { id: 5, empresa: 'Alimentos Premium', contacto: 'Antonio Ramos', email: 'aramos@aliprem.com', telefono: '+57 3124678901', categoria: 'Alimentación', estado: 'Activo', calificacion: 4 },
+  { id: 6, empresa: 'Moda y Estilo', contacto: 'Lucía Mendoza', email: 'lmendoza@modaestilo.com', telefono: '+57 3187789012', categoria: 'Textil', estado: 'Pendiente', calificacion: 0 },
 ]
 
 const estadoClasses = {

@@ -1,14 +1,14 @@
 import { useState } from 'react'
 
 const clientesData = [
-  { id: 1, nombre: 'Ana García', email: 'ana.garcia@email.com', telefono: '+34 612 345 678', ciudad: 'Madrid', estado: 'Activo', compras: 32 },
-  { id: 2, nombre: 'Carlos López', email: 'carlos.lopez@email.com', telefono: '+34 623 456 789', ciudad: 'Barcelona', estado: 'Activo', compras: 18 },
-  { id: 3, nombre: 'Laura Martínez', email: 'laura.martinez@email.com', telefono: '+34 634 567 890', ciudad: 'Valencia', estado: 'Inactivo', compras: 5 },
-  { id: 4, nombre: 'Pedro Sánchez', email: 'pedro.sanchez@email.com', telefono: '+34 645 678 901', ciudad: 'Sevilla', estado: 'Activo', compras: 47 },
-  { id: 5, nombre: 'María Fernández', email: 'maria.fernandez@email.com', telefono: '+34 656 789 012', ciudad: 'Bilbao', estado: 'Activo', compras: 23 },
-  { id: 6, nombre: 'Juan Torres', email: 'juan.torres@email.com', telefono: '+34 667 890 123', ciudad: 'Zaragoza', estado: 'Pendiente', compras: 0 },
-  { id: 7, nombre: 'Isabel Ruiz', email: 'isabel.ruiz@email.com', telefono: '+34 678 901 234', ciudad: 'Málaga', estado: 'Activo', compras: 11 },
-  { id: 8, nombre: 'Miguel Díaz', email: 'miguel.diaz@email.com', telefono: '+34 689 012 345', ciudad: 'Murcia', estado: 'Inactivo', compras: 3 },
+    { id: 1, nombre: 'Ana García', email: 'ana.garcia@email.com', telefono: '+57 3112345678', ciudad: 'Bogotá', estado: 'Activo', compras: 32 },
+  { id: 2, nombre: 'Carlos López', email: 'carlos.lopez@email.com', telefono: '+57 3209456789', ciudad: 'Medellín', estado: 'Activo', compras: 18 },
+  { id: 3, nombre: 'Laura Martínez', email: 'laura.martinez@email.com', telefono: '+57 3152567890', ciudad: 'Cali', estado: 'Inactivo', compras: 5 },
+  { id: 4, nombre: 'Pedro Sánchez', email: 'pedro.sanchez@email.com', telefono: '+57 3165678901', ciudad: 'Barranquilla', estado: 'Activo', compras: 47 },
+  { id: 5, nombre: 'María Fernández', email: 'maria.fernandez@email.com', telefono: '+57 3124789012', ciudad: 'Cartagena', estado: 'Activo', compras: 23 },
+  { id: 6, nombre: 'Juan Torres', email: 'juan.torres@email.com', telefono: '+57 3187890123', ciudad: 'Bucaramanga', estado: 'Pendiente', compras: 0 },
+  { id: 7, nombre: 'Isabel Ruiz', email: 'isabel.ruiz@email.com', telefono: '+57 3102901234', ciudad: 'Santa Marta', estado: 'Activo', compras: 11 },
+  { id: 8, nombre: 'Miguel Díaz', email: 'miguel.diaz@email.com', telefono: '+57 3219012345', ciudad: 'Manizales', estado: 'Inactivo', compras: 3 },
 ]
 
 const estadoClasses = {
