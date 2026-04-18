@@ -114,8 +114,11 @@ admin-panel-react-vite/
 
 ## Capturas
 <img width="1920" height="962" alt="image" src="https://github.com/user-attachments/assets/2939b573-08c1-445e-8818-b104eaf8d91d" />
+
 <img width="1920" height="962" alt="image" src="https://github.com/user-attachments/assets/eac36167-1cb8-42de-b0e6-16924195ce66" />
+
 <img width="1920" height="962" alt="image" src="https://github.com/user-attachments/assets/e203970d-8aff-4cf4-8e0b-63856e79881d" />
+
 <img width="1920" height="962" alt="image" src="https://github.com/user-attachments/assets/3f80f453-f216-4d95-b43e-1913c62da7b0" />
 
 
